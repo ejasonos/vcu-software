@@ -60,7 +60,7 @@ function buildVCUStateContext(vcuState: AssistantState): string {
 }
 
 const openai = new OpenAI({
-  apiKey: process.env.NEXT_PUBLIC_OPENAI_API_KEY,
+  apiKey: process.env.OPENAI_API_KEY,
   baseURL: process.env.NEXT_PUBLIC_OPENAI_BASE_URL,
 });
 
