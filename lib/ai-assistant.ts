@@ -89,7 +89,7 @@ export async function generateAIResponse(userMessage: string, vcuState: Assistan
 
   try {
     const response = await openai.chat.completions.create({
-      model: 'meta/llama-3.2-11b-vision-instruct',
+      model: 'meta/muse-glimmer-30b',
       messages,
       temperature: 0.2,
     });
