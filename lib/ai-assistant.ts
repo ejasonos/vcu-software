@@ -89,7 +89,7 @@ export async function generateAIResponse(userMessage: string, vcuState: Assistan
 
   try {
     const response = await openai.chat.completions.create({
-      model: 'meta/muse-glimmer-30b',
+      model: 'nvidia/nemotron-3-ultra-550b-a55b',
       messages,
       temperature: 0.2,
     });
